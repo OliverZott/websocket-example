@@ -1,0 +1,11 @@
+@minimalapi_aot_websocket_HostAddress = http://localhost:5134
+
+GET {{minimalapi_aot_websocket_HostAddress}}/todos/
+Accept: application/json
+
+###
+
+GET {{minimalapi_aot_websocket_HostAddress}}/todos/1
+Accept: application/json
+
+###
