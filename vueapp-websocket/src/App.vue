@@ -7,7 +7,7 @@ const message = ref('')
 const messages = ref<string[]>([])
 
 const connect = () => {
-  ws.value = new WebSocket('ws://localhost:5134/ws')
+  ws.value = new WebSocket('ws://localhost:5134/ws')  // for AOT version of backend us port 5000
   
   ws.value.onopen = () => {
     connected.value = true
